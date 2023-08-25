@@ -1,1 +1,25 @@
-Welcome to the Berkoy-MTEC1005-Fall2023 wiki!
+# **MTEC 1005 (Wednesday section) Wiki**  
+
+_Welcome to our digital home!_  
+
+
+
+Here is our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Syllabus).       
+  
+Details on [Arduino kit requirements](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Arduino-Requirements).  
+    
+And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Resources).    
+  
+The browser version of [our Slack channel is here](https://mtec-1005-Fall2023-W.slack.com) (though installing the app is recommended).     
+  
+For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
+  
+  
+## Lab Assignments:     
+_coming soon_  
+
+
+
+
+  
+
