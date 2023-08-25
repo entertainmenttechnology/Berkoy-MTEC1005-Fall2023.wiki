@@ -7,10 +7,12 @@ City University of New York
 Fall 2023   
      
   
-## COURSE INFORMATION  
-When: Wednesdays 6 - 8:30 PM        
-Location: Voorhees V-225    
+## COURSE INFORMATION    
+MTEC 1005 D290 (21307)   
+Physical Computing Skills Lab   
 Professor: Allison Berkoy  
+Wednesdays, 6 - 8:30 PM        
+IN PERSON: Voorhees V-225    
 Course site: https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023          
 Slack: https://MTEC1005-FALL2023-W.slack.com      
 Email: allison.berkoy48@citytech.cuny.edu          
