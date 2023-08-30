@@ -16,7 +16,7 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
   
   
 ## Lab Assignments:     
-_coming soon_  
+[Session 1 (8.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-1-(8.30))
 
 
 
