@@ -7,4 +7,15 @@
 
 
 ## What We Looked at 
-_coming soon_  
+(WHAT IS PHYSICAL COMPUTING?)  
+
+First sculpture in the world controlled by a computer?  
+[The Senster (1970) – Edward Ihnatowicz](https://youtu.be/1jDt5unArNk)   
+  
+Student project using Arduino-- an interactive sculpture and simple game:   
+[AuraFlora AFB1 by Frank (2012)](https://youtu.be/6QGpT1OvI_g) 
+
+Experimental interfaces in gaming:  
+[Nintendo Labo](https://youtu.be/P3Bd3HUMkyU)   
+  
+(_To be continued... More next time_)
