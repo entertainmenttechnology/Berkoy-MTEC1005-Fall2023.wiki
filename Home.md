@@ -19,7 +19,8 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 [Session 1 (8.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-1-(8.30))   
 [Session 2 (9.6)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-2-(9.6))    
 [Session 3 (9.13)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-3-(9.13))     
-[Session 4 (9.20)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-4-(9.20))
+[Session 4 (9.20)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-4-(9.20))   
+[Session 5 (9.27)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Session-5-(9.27))
 
 
 
