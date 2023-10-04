@@ -10,7 +10,9 @@ Details on [Arduino kit requirements](https://github.com/entertainmenttechnology
     
 And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Resources).    
   
-The browser version of [our Slack channel is here](https://mtec-1005-Fall2023-W.slack.com) (though installing the app is recommended).     
+The browser version of [our Slack channel is here](https://mtec-1005-Fall2023-W.slack.com) (though installing the app is recommended).   
+  
+Explore stuff happening in NYC with [extra credit event reviews](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-Fall2023/wiki/Event-Review-for-Things-to-See).       
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
   
